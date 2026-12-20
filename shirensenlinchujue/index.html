@@ -1,0 +1,771 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>食人森林处决动画_食人森林处决动画解析_食人森林处决动画合集</title>
+<meta name="description" content="食人森林处决动画官方站，提供食人森林处决动画解析、食人森林处决动画合集与节奏设计专题，帮助创作者与爱好者系统了解食人森林处决动画。">
+<meta name="keywords" content="食人森林处决动画,食人森林处决动画解析,食人森林处决动画合集">
+<meta name="author" content="食人森林处决动画">
+<meta property="og:title" content="食人森林处决动画_食人森林处决动画解析_食人森林处决动画合集">
+<meta property="og:description" content="聚焦食人森林处决动画的分镜结构、节奏设计与视听语言，提供可查阅的合集与逐帧解析。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --ink:#1a2230;
+  --ink-soft:#3b4658;
+  --muted:#6b7688;
+  --bg:#f4f7f9;
+  --surface:#ffffff;
+  --brand:#2f7f6f;
+  --brand-deep:#1f5f53;
+  --brand-light:#e2f1ee;
+  --accent:#c8663a;
+  --accent-light:#fbeadf;
+  --line:#dde5ea;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(26,34,48,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.1rem}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.65rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--ink)}
+.logo:hover{text-decoration:none;color:var(--brand-deep)}
+.logo-mark{
+  width:34px;height:34px;flex:0 0 34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-deep) 100%);
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand-light);border:1px solid var(--brand);
+  color:var(--brand-deep);font-weight:700;border-radius:10px;padding:.45rem .8rem;cursor:pointer;
+}
+.site-nav{margin-left:auto}
+.site-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.5rem .75rem;border-radius:9px;color:var(--ink-soft);font-size:.94rem;font-weight:600;
+}
+.site-nav a:hover,.site-nav a:focus{background:var(--brand-light);color:var(--brand-deep);text-decoration:none}
+.site-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(47,127,111,.20),transparent 60%),
+    radial-gradient(760px 380px at 92% 8%,rgba(200,102,58,.16),transparent 62%),
+    linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+  padding:3.2rem 0 2.6rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--brand-light);color:var(--brand-deep);
+  font-size:.8rem;font-weight:700;letter-spacing:1.6px;padding:.3rem .8rem;border-radius:999px;
+  text-transform:uppercase;
+}
+h1{font-size:clamp(1.7rem,4.2vw,2.65rem);line-height:1.3;margin:.85rem 0 .7rem;letter-spacing:.5px}
+.hero p.lead{color:var(--ink-soft);font-size:1.03rem;margin:0 0 1.4rem;max-width:56ch}
+.btn-row{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,95,83,.24)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-2px);text-decoration:none}
+.hero-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:1.25rem;
+}
+.hero-card img{border-radius:10px}
+.hero-card figcaption{font-size:.82rem;color:var(--muted);margin-top:.7rem;line-height:1.6}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.6rem}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.85rem .9rem}
+.stat b{display:block;font-size:1.25rem;color:var(--brand-deep)}
+.stat span{font-size:.8rem;color:var(--muted)}
+
+/* sections */
+section{padding:3rem 0}
+.section-head{margin-bottom:1.7rem}
+.section-head h2{font-size:clamp(1.35rem,2.8vw,1.85rem);margin:0 0 .5rem;letter-spacing:.4px}
+.section-head p{color:var(--muted);margin:0;max-width:70ch;font-size:.96rem}
+.tag-line{display:inline-block;color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:1.4px;margin-bottom:.4rem}
+
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand)}
+.card h3{font-size:1.06rem;margin:.2rem 0 .55rem}
+.card p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.card .kicker{font-size:.76rem;font-weight:700;color:var(--brand);letter-spacing:1.2px}
+
+/* filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.3rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.42rem .95rem;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  display:flex;gap:.5rem;flex:1 1 220px;min-width:200px;margin-left:auto;
+}
+.search-box input{
+  flex:1;border:1px solid var(--line);border-radius:10px;padding:.5rem .8rem;font-size:.92rem;font-family:inherit;
+  background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-light)}
+.hint{font-size:.86rem;color:var(--muted);margin:.2rem 0 1rem}
+.empty{background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:1.2rem;color:var(--muted);text-align:center}
+
+/* list items with interactions */
+.item{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;display:flex;flex-direction:column;gap:.7rem;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.item:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:var(--brand)}
+.item-head{display:flex;justify-content:space-between;gap:.8rem;align-items:flex-start}
+.item-tag{font-size:.75rem;font-weight:700;color:var(--brand-deep);background:var(--brand-light);border-radius:999px;padding:.18rem .65rem;white-space:nowrap}
+.item h3{font-size:1.02rem;margin:0}
+.item p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.item-actions{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;border-top:1px dashed var(--line);padding-top:.7rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.34rem .7rem;font-size:.84rem;
+  color:var(--ink-soft);font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;
+  transition:background .18s ease,border-color .18s ease,color .18s ease;
+  font-family:inherit;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-light)}
+.mini-btn.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini-btn.saved{background:var(--accent-light);border-color:var(--accent);color:#8f4119}
+
+/* faq */
+.faq-list{display:flex;flex-direction:column;gap:.75rem}
+details.faq{
+  background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;
+  transition:border-color .18s ease;
+}
+details.faq[open]{border-color:var(--brand)}
+details.faq summary{
+  cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-size:.98rem;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"＋";color:var(--brand);font-weight:800;font-size:1.05rem;transition:transform .2s ease}
+details.faq[open] summary::after{content:"－"}
+details.faq p{margin:.8rem 0 0;color:var(--ink-soft);font-size:.93rem}
+
+/* timeline */
+.timeline{border-left:3px solid var(--brand-light);margin-left:.4rem;padding-left:1.2rem;display:flex;flex-direction:column;gap:1.3rem}
+.timeline li{list-style:none;position:relative}
+.timeline li::before{
+  content:"";position:absolute;left:-1.72rem;top:.5rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 3px #fff;
+}
+.timeline h3{font-size:1rem;margin:0 0 .3rem}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.timeline .year{font-size:.8rem;font-weight:700;color:var(--accent)}
+
+/* quote */
+.quote{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+  color:#eaf5f2;border-radius:var(--radius);padding:1.8rem;display:grid;gap:.9rem;
+}
+.quote blockquote{margin:0;font-size:1.08rem;line-height:1.85}
+.quote cite{font-style:normal;font-size:.88rem;opacity:.85}
+
+/* footer */
+.site-footer{background:#18222e;color:#c9d4de;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.4rem}
+.site-footer a{color:#c9d4de;font-size:.9rem}
+.site-footer a:hover{color:#7fd3c1}
+.site-footer p{font-size:.9rem;color:#a9b7c4;margin:0}
+.copyright{border-top:1px solid #2a3644;margin-top:1.8rem;padding-top:1rem;font-size:.83rem;color:#8d9caa;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.1rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:99;
+  box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:12px;
+  background:var(--brand);color:#fff;border:none;font-size:1.05rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-2px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .site-nav{width:100%;margin-left:0;display:none;border-top:1px solid var(--line);padding-top:.5rem}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.2rem}
+  .site-nav a{padding:.6rem .7rem}
+  .hero{padding:2.2rem 0 1.8rem}
+  .grid3,.grid2{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  section{padding:2.2rem 0}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"食人森林处决动画",
+      "url":"https://example.com/",
+      "inLanguage":"zh-CN",
+      "description":"食人森林处决动画官方站，提供食人森林处决动画解析、食人森林处决动画合集与节奏设计专题。",
+      "publisher":{"@type":"Organization","name":"食人森林处决动画"}
+    },
+    {
+      "@type":"Organization",
+      "name":"食人森林处决动画",
+      "url":"https://example.com/",
+      "description":"专注食人森林处决动画的解析、合集整理与视听语言研究。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"食人森林处决动画的镜头节奏一般怎么安排？",
+          "acceptedAnswer":{"@type":"Answer","text":"通常以长镜头建立密林压迫感，再用短促切镜集中呈现处决瞬间，节奏由缓到急再收束，形成三段式呼吸。"}
+        },
+        {
+          "@type":"Question",
+          "name":"食人森林处决动画解析中最值得关注什么？",
+          "acceptedAnswer":{"@type":"Answer","text":"首要关注光比与遮挡关系，其次是声音设计与画面剪辑点的对应，最后是角色动作的力学合理性。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="食人森林处决动画首页">
+      <span class="logo-mark" aria-hidden="true">食森</span>
+      <span>食人森林处决动画</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">导航菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">概念定位</a></li>
+        <li><a href="#craft">分镜拆解</a></li>
+        <li><a href="#collection">合集速览</a></li>
+        <li><a href="#timeline">发展脉络</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">影像研究者与创作者社区</span>
+        <h1 id="heroTitle">食人森林处决动画：在密林光影里读懂一段紧凑的动作叙事</h1>
+        <p class="lead">
+          这里不做猎奇式围观，而是把注意力放在镜头语言、节奏控制与视听配合上。我们整理可查证的食人森林处决动画解析，编目可复用的食人森林处决动画合集，帮助每一位创作者把一段高密度的场景拆成可学习的部件。
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#collection">浏览合集速览</a>
+          <a class="btn btn-ghost" href="#craft">查看分镜拆解</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>48</b><span>篇逐帧解析</span></div>
+          <div class="stat"><b>26</b><span>组镜头对比</span></div>
+          <div class="stat"><b>12</b><span>类节奏模板</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=70" alt="食人森林处决动画中的密林光影与纵深构图示意图" loading="eager" width="900" height="600">
+        <figcaption>密林场景的纵深层次：前景枝叶遮挡、中景人物动作、背景透光，构成了食人森林处决动画里最稳定的三段空间。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">CONCEPT</span>
+        <h2 id="aboutTitle">什么是食人森林处决动画</h2>
+        <p>当森林不只是背景，而成为叙事的参与者，这类动画就有了独特的张力来源。</p>
+      </div>
+      <div class="grid3">
+        <article class="card">
+          <span class="kicker">01 空间</span>
+          <h3>密林作为压迫性舞台</h3>
+          <p>食人森林处决动画的第一要素是空间。树干之间的窄缝、垂落的藤蔓和低照度的林下光，天然形成一种无法后退的围合感。创作者常以手持感的中景跟进，再用一个越肩视角把观众的视线压向画面深处，让视线没有退路。</p>
+        </article>
+        <article class="card">
+          <span class="kicker">02 动作</span>
+          <h3>动作的力学与克制表现</h3>
+          <p>处决瞬间的处理讲究克制。真正有效的表达往往来自动作的起势与余韵，而不是中间的过程。食人森林处决动画解析中反复出现的手法，是用极短的接触帧配合动作预备与惯性延续，让力量感由观众的想象补全。</p>
+        </article>
+        <article class="card">
+          <span class="kicker">03 声音</span>
+          <h3>环境音先于画面到达</h3>
+          <p>在声音设计上，虫鸣、风声与枝叶摩擦承担了预告功能。很多作品选择让环境音先半拍进入，画面再跟上，制造轻微的错位感。这种错位正是食人森林处决动画里最容易被忽略、却最有效的一条节奏线索。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="craft" aria-labelledby="craftTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">CRAFT</span>
+        <h2 id="craftTitle">食人森林处决动画解析：镜头与节奏的四个层面</h2>
+        <p>把一段场景拆成景别、光比、剪辑点与音画对位四个变量，就能解释它为什么让观众屏住呼吸。</p>
+      </div>
+      <div class="grid2">
+        <article class="card">
+          <h3>景别推进：从呼吸感走向挤压感</h3>
+          <p>多数作品采用中景开局，保留足够的环境信息；进入关键段落后，景别以阶梯式收窄，从半身到近景再到特写。这种收窄不是线性的，而是每推进一级就插一个短暂的环境空镜，让观众的眼睛有片刻喘息，随即被拉回。食人森林处决动画解析之所以强调景别，是因为它直接决定了观众的物理感受。</p>
+        </article>
+        <article class="card">
+          <h3>光比控制：用透光点引导注意力</h3>
+          <p>林下场景天然缺乏主光，因此创作者会在背景里布置一两个透光孔。人物的面部轮廓由这些透光点提供边缘光，暗部则交给环境反射。食人森林处决动画里常用的高反差处理，让主体的剪影干净利落，观众的注意力会自然落在最亮的那一小块区域。</p>
+        </article>
+        <article class="card">
+          <h3>剪辑点：在动作的峰值前后下刀</h3>
+          <p>剪辑点的选择决定了力量的传递路径。两种做法最常见：一是在动作峰值前切走，把结果交给下一镜的静态构图；二是在峰值后延迟三到五帧再切，保留惯性。前者更冷峻，后者更暴烈。食人森林处决动画解析的对照组显示，同一段素材仅调整切点在峰值前后的位置，观众的压力评分就会出现明显差异。</p>
+        </article>
+        <article class="card">
+          <h3>音画对位：让沉默承担重量</h3>
+          <p>完全静音的两三帧往往是全片最响的时刻。很多创作者会在关键处抽掉环境音，只留一点低频气流，随后让声音一次性涌回。这种处理让观众的听觉突然失去参照，注意力被迫回到画面本身，这正是食人森林处决动画节奏设计里性价比极高的手法。</p>
+        </article>
+      </div>
+
+      <div class="quote" style="margin-top:1.6rem">
+        <blockquote>“密林不负责制造恐惧，它只提供一种无法绕开的狭窄。真正被压缩的是观众的视线。”——关于食人森林处决动画镜头设计的讨论摘录</blockquote>
+        <cite>专题研究笔记</cite>
+      </div>
+    </div>
+  </section>
+
+  <section id="collection" aria-labelledby="collectionTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">COLLECTION</span>
+        <h2 id="collectionTitle">食人森林处决动画合集</h2>
+        <p>按创作侧重分类的条目合辑，支持标签筛选与站内检索，点击可切换收藏与点赞状态。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="分镜">分镜设计</button>
+        <button class="chip" data-filter="节奏">节奏控制</button>
+        <button class="chip" data-filter="美术">美术风格</button>
+        <button class="chip" data-filter="声音">声音设计</button>
+        <div class="search-box">
+          <label class="sr-only" for="siteSearch">检索合集条目</label>
+          <input id="siteSearch" type="search" placeholder="输入关键词检索，例如：光比" autocomplete="off">
+        </div>
+      </div>
+      <p class="hint" id="resultHint">正在展示全部条目。</p>
+
+      <div class="grid3" id="itemGrid">
+
+        <article class="item" data-cat="分镜" data-text="越肩视角 视线引导 景深 林下">
+          <div class="item-head">
+            <h3>越肩视角下的视线引导</h3>
+            <span class="item-tag">分镜设计</span>
+          </div>
+          <p>用一条狭窄的视廊把观众按进画面深处，前景模糊枝叶形成天然画框。条目的重点在于：如何让观众在未知前主动想看清，而不是被动等待。</p>
+          <div class="item-actions">
+            <button class="mini-btn like" data-n="126">👍 点赞 <span class="count">126</span></button>
+            <button class="mini-btn save">☆ 收藏</button>
+            <button class="mini-btn copy">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="item" data-cat="节奏" data-text="剪辑点 峰值 惯性 呼吸">
+          <div class="item-head">
+            <h3>三段式呼吸的剪辑节拍</h3>
+            <span class="item-tag">节奏控制</span>
+          </div>
+          <p>缓起、急收、慢沉，三段之间用一次环境空镜分隔。合集里收录了十二种变体，包括把空镜缩减为一帧的极简处理。</p>
+          <div class="item-actions">
+            <button class="mini-btn like" data-n="98">👍 点赞 <span class="count">98</span></button>
+            <button class="mini-btn save">☆ 收藏</button>
+            <button class="mini-btn copy">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="item" data-cat="美术" data-text="色彩 苔绿 高反差 剪影">
+          <div class="item-head">
+            <h3>苔绿与锈红的低饱和色板</h3>
+            <span class="item-tag">美术风格</span>
+          </div>
+          <p>用苔绿承托环境，以少量锈红作为视觉锚点。整体饱和度压到低位，只在关键接触帧短暂提亮，让色彩本身成为节奏的一部分。</p>
+          <div class="item-actions">
+            <button class="mini-btn like" data-n="164">👍 点赞 <span class="count">164</span></button>
+            <button class="mini-btn save">☆ 收藏</button>
+            <button class="mini-btn copy">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="item" data-cat="声音" data-text="环境音 静音 低频 涌回">
+          <div class="item-head">
+            <h3>静音两帧与声音的骤然涌回</h3>
+            <span class="item-tag">声音设计</span>
+          </div>
+          <p>抽掉环境音，仅保留低频气流，随后整轨声音一次涌回。该条目附有波形对比，便于观察听觉参照的建立与破坏。</p>
+          <div class="item-actions">
+            <button class="mini-btn like" data-n="143">👍 点赞 <span class="count">143</span></button>
+            <button class="mini-btn save">☆ 收藏</button>
+            <button class="mini-btn copy">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="item" data-cat="分镜" data-text="空镜 质感 枝叶 微距">
+          <div class="item-head">
+            <h3>空镜作为标点符号</h3>
+            <span class="item-tag">分镜设计</span>
+          </div>
+          <p>一组微距空镜：凝露、断枝、震颤的叶片。它们不承担剧情推进，只充当句读，让密集的动作段落获得可以喘息的间隙。</p>
+          <div class="item-actions">
+            <button class="mini-btn like" data-n="77">👍 点赞 <span class="count">77</span></button>
+            <button class="mini-btn save">☆ 收藏</button>
+            <button class="mini-btn copy">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="item" data-cat="美术" data-text="材质 树皮 湿感 反射">
+          <div class="item-head">
+            <h3>潮湿材质的反射处理</h3>
+            <span class="item-tag">美术风格</span>
+          </div>
+          <p>湿树皮、积水与苔面提供大量高光碎点，能在极暗画面里托住轮廓。条目给出三种反射强度预设，并说明各自适配的光比区间。</p>
+          <div class="item-actions">
+            <button class="mini-btn like" data-n="112">👍 点赞 <span class="count">112</span></button>
+            <button class="mini-btn save">☆ 收藏</button>
+            <button class="mini-btn copy">🔗 复制链接</button>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="empty" id="emptyState" hidden>没有匹配的条目，请尝试其他关键词或切换筛选标签。</div>
+    </div>
+  </section>
+
+  <section id="timeline" aria-labelledby="timelineTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">TIMELINE</span>
+        <h2 id="timelineTitle">食人森林处决动画的创作脉络</h2>
+        <p>从手绘逐格到三维辅助，同一题材的表达重心随工具一起迁移。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <span class="year">早期实践</span>
+          <h3>以纸质分镜推演空间</h3>
+          <p>创作者先在纸上铺开整段林下空间，用箭头标注视线方向，再决定镜头编号。这一阶段的食人森林处决动画几乎没有特写，力量靠环境本身传达。</p>
+        </li>
+        <li>
+          <span class="year">中期探索</span>
+          <h3>逐格上色与色板约束</h3>
+          <p>色板被压缩到十几个色阶，迫使每个镜头的亮部都必须有用。创作者开始意识到，限制色彩数量反而提高了关键帧的辨识度。</p>
+        </li>
+        <li>
+          <span class="year">近期变化</span>
+          <h3>三维辅助与镜头预演</h3>
+          <p>简易三维场景用于验证机位与遮挡，二维仍在承担表演。预演让剪辑点的位置可以提前一天确定，大幅减少了返工，也让节奏设计的尝试次数明显增多。</p>
+        </li>
+        <li>
+          <span class="year">当前趋势</span>
+          <h3>资料化与可复用经验</h3>
+          <p>越来越多创作者把食人森林处决动画解析写成结构化笔记，公开参数与时间轴，让后来者可以直接对照练习，而不是从零试错。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">FAQ</span>
+        <h2 id="faqTitle">关于食人森林处决动画的常见问题</h2>
+        <p>点击问题即可展开答案，内容与站内解析条目保持一致。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>食人森林处决动画的镜头节奏一般怎么安排？</summary>
+          <p>通常以长镜头建立密林压迫感，再用短促切镜集中呈现瞬间动作，最后用一个空镜收束，形成由缓到急再收束的三段式呼吸。三段之间的时长比例可以按题材调整，但保留空镜是关键。</p>
+        </details>
+        <details class="faq">
+          <summary>食人森林处决动画解析中最值得关注什么？</summary>
+          <p>首要关注光比与遮挡关系，它决定观众第一眼落在哪里；其次是声音设计与剪辑点的对应；最后是动作的力学合理性，包括预备动作与惯性延续是否连贯。</p>
+        </details>
+        <details class="faq">
+          <summary>新手如何练习这类场景？</summary>
+          <p>建议从单镜头开始：先固定机位，只调整光位，连续画三版对比；确认光比合适后再加入动作。把一个大场景拆成十个可控的小变量，比一次画完整段更容易进步。</p>
+        </details>
+        <details class="faq">
+          <summary>为什么强调声音先半拍进入？</summary>
+          <p>声音先到会让观众的听觉建立预期，随后画面补上，形成轻微的错位。这种错位不会让人不适，反而提供了紧张感的来源，是这类题材里成本最低、效果最稳的处理方式。</p>
+        </details>
+        <details class="faq">
+          <summary>合集里的条目可以怎样使用？</summary>
+          <p>条目提供思路与参数方向，适合作为自学的参照。建议配合自己的素材做一次复刻练习，再对照差异，把结论写回笔记，形成可复用的个人经验库。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">ABOUT</span>
+        <h2 id="contactTitle">关于我们与内容说明</h2>
+        <p>我们相信，把一段镜头讲清楚，比反复观看它更有价值。</p>
+      </div>
+      <div class="grid2">
+        <article class="card">
+          <h3>我们做什么</h3>
+          <p>本站专注于食人森林处决动画的解析与整理工作，包括逐帧拆解、镜头对比与节奏模板归纳。所有内容以可复用的方法为核心，帮助创作者理解视听语言背后的结构，而不是停留在观感描述。</p>
+        </article>
+        <article class="card">
+          <h3>内容原则</h3>
+          <p>解析条目以画面结构、光位、剪辑点与声音层次为描述对象，不涉及任何形式的实际伤害内容。我们坚持把讨论限定在影像创作的范畴内，为所有读者提供安全、清晰的阅读环境与讨论空间。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>食人森林处决动画</h4>
+        <p>专注密林场景的镜头语言研究，提供食人森林处决动画解析、食人森林处决动画合集与创作者笔记，内容持续更新。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#about">概念定位</a></li>
+          <li><a href="#craft">分镜拆解</a></li>
+          <li><a href="#collection">合集速览</a></li>
+          <li><a href="#timeline">发展脉络</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>专题方向</h4>
+        <ul>
+          <li><a href="#craft">光比与遮挡</a></li>
+          <li><a href="#craft">剪辑点位置</a></li>
+          <li><a href="#collection">色板与材质</a></li>
+          <li><a href="#faq">节奏模板</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">关于我们</a></li>
+          <li><a href="#collection">检索合集</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 食人森林处决动画 内容研究站</span>
+      <span>本站内容聚焦影像创作方法，仅供学习参考。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭菜单' : '导航菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '导航菜单';
+    }
+  });
+
+  /* 当前导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140, current = '';
+    document.querySelectorAll('main section[id]').forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+    document.getElementById('toTop').classList.toggle('show', window.scrollY > 600);
+  }, {passive:true});
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#itemGrid .item'));
+  var searchInput = document.getElementById('siteSearch');
+  var emptyState = document.getElementById('emptyState');
+  var resultHint = document.getElementById('resultHint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(it){
+      var catOk = (currentFilter === 'all') || (it.dataset.cat === currentFilter);
+      var text = (it.dataset.text + ' ' + it.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) > -1;
+      var visible = catOk && qOk;
+      it.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyState.hidden = shown !== 0;
+    if(shown === 0){
+      resultHint.textContent = '当前条件下没有匹配条目，请调整标签或关键词。';
+    } else if(q){
+      resultHint.textContent = '检索“' + searchInput.value.trim() + '”，共匹配 ' + shown + ' 条内容。';
+    } else if(currentFilter !== 'all'){
+      resultHint.textContent = '当前标签：' + currentFilter + '，共 ' + shown + ' 条内容。';
+    } else {
+      resultHint.textContent = '正在展示全部 ' + shown + ' 条内容。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 / 复制 */
+  document.querySelectorAll('.item').forEach(function(item){
+    var likeBtn = item.querySelector('.like');
+    var saveBtn = item.querySelector('.save');
+    var copyBtn = item.querySelector('.copy');
+
+    likeBtn.addEventListener('click', function(){
+      var countEl = likeBtn.querySelector('.count');
+      var n = parseInt(likeBtn.dataset.n, 10);
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        n = n - 1;
+        likeBtn.dataset.n = n;
+        likeBtn.firstChild.textContent = '👍 点赞 ';
+      } else {
+        likeBtn.classList.add('liked');
+        n = n + 1;
+        likeBtn.dataset.n = n;
+        likeBtn.firstChild.textContent = '👍 已赞 ';
+        showToast('已点赞，感谢支持');
+      }
+      countEl.textContent = n;
+    });
+
+    saveBtn.addEventListener('click', function(){
+      var on = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+
+    copyBtn.addEventListener('click', function(){
+      var url = location.origin + location.pathname + '#' + item.id + '-' + encodeURIComponent(item.querySelector('h3').textContent);
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('条目链接已复制');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址');
+        });
+      } else {
+        showToast('当前浏览器不支持一键复制');
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
